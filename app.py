@@ -3,7 +3,7 @@ import pickle
 import pandas as pd
 
 # Load Model
-model = pickle.load(open("loan_approval_model.pkl",)
+model = pickle.load(open("loan_approval_model.pkl")
 
 st.title("🏦 Loan Approval Prediction")
 
